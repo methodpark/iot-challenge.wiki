@@ -1,0 +1,59 @@
+=== Willkommen im iot-challenge-Wiki! ===
+
+=== Jedes Team erhält ===
+
+* Raspberry Pi Zero W (1)
+** https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card
+** GPIO Lib fuer den Pi Zero: https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/
+* Netzteil Pi (1)
+* Adapter Mini HDMI auf HDMI (1)
+* Adapter Micro USB auf USB (1)
+* Bewegungssensor: http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version (1)
+** https://github.com/Seeed-Studio/PIR_Motion_Sensor
+* Accelerometer: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g (1)
+** https://github.com/adafruit/Adafruit_LIS3DH
+* Mikrofon: http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 (1)
+* Neoxpixel (5)
+** https://build.particle.io/libs/neopixel/
+* Lichtsensor: http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U (1)
+* Temp / Humidity: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
+** https://github.com/adafruit/Adafruit_Si7021
+* Taster (1)
+* Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
+** http://www.planetarduino.org/?cat=37
+* Rotary Switch: http://www.exp-tech.de/mini-8-way-rotary-selector-switch-sp8t?___SID=U (1)
+* OLED: http://www.exp-tech.de/0-96-inch-oled-a (1)
+** http://www.waveshare.com/wiki/0.96inch_OLED_(A)
+** https://arduino.stackexchange.com/questions/4263/need-help-hooking-up-an-oled-display bzw. https://github.com/TheSauceMan/u8glib-particle/tree/master/firmware
+* Breadboard groß (1)
+* Photon Starter Kit (1)
+** https://docs.particle.io/guide/getting-started/intro/photon/
+** IDE https://github.com/spark/particle-dev-app
+* Photon Powershield (1)
+** https://docs.particle.io/datasheets/particle-shields/#power-shield
+
+=== Im Pool ===
+
+* Raspberry Pi Zero W (2)
+* Netzteil Pi (2)
+* Pi Kamera (2)
+* Pi Kamera Bereitbandkabel (2)
+* Adapter Mini HDMI auf HDMI (2)
+* Adapter Micro USB auf USB (2)
+* Gehäuse Pi (2)
+* SD 16 GB (2)
+* HDMI Kabel (2)
+* Bewegungssensor: http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version (2)
+* Accelerometer: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g (2)
+* Mikrofon: http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 (2)
+* Lichtsensor: http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U (2)
+* Temp / Humidity: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (2)
+* Taster (5)
+* Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (2)
+* Rotary Switch: http://www.exp-tech.de/mini-8-way-rotary-selector-switch-sp8t?___SID=U (2)
+* OLED: http://www.exp-tech.de/0-96-inch-oled-a (2)
+* Breadboard groß (2)
+* Photon (1)
+* Intel Genuino (1)
+* Genuino
+* Amazon Echo Dot (1)
