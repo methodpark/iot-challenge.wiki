@@ -10,6 +10,7 @@
 * Adapter Micro USB auf USB (1)
 * Bewegungsmelder: [http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version Datenblatt]
 ** Mehr Infos sind im [http://wiki.seeed.cc/Grove-PIR_Motion_Sensor/#with-raspberry-pi Wiki] des Herstellers zu finden
+** https://www.raspberrypi.org/learning/parent-detector/worksheet/
 ** Beispielprogramm auf [https://github.com/Seeed-Studio/PIR_Motion_Sensor Github]
 
 * Beschleunigungssensor: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g (1)
