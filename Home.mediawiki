@@ -39,7 +39,7 @@
 * Raspberry Pi Zero W (2)
 * Netzteil Pi (2)
 * Pi Kamera (2)
-** https://www.raspberrypi.org/resources/learn/
+** https://www.raspberrypi.org/learning/getting-started-with-picamera/
 * Pi Kamera Bereitbandkabel (2)
 * Adapter Mini HDMI auf HDMI (2)
 * Adapter Micro USB auf USB (2)
