@@ -5,7 +5,7 @@
 === Controller ===
 
 * [https://www.raspberrypi.org/products/pi-zero-w/ '''Raspberry Pi Zero W''']
-** [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ GPIO Lib fuer den Pi Zero, mit ganz vielen [https://gpiozero.readthedocs.io/en/stable/recipes.html Beispiel]
+** [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ GPIO Lib fuer den Pi Zero], mit ganz vielen [https://gpiozero.readthedocs.io/en/stable/recipes.html Beispiel]
 ** SD-Karte mit aktuellem [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
 * Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
