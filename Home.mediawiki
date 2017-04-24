@@ -2,11 +2,9 @@
 
 === Jedes Team erhält ===
 
-
-
 * Raspberry Pi Zero W 
-** [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card Start here]
 ** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
+** SD-Karte mit aktuellen [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
 * Adapter Mini HDMI auf HDMI  - Zum Anschluss eines Monitors an den Raspberry Pi
 * Adapter Micro USB auf USB  - Zum Anschluss von Maus und Tastatur
@@ -21,11 +19,9 @@
 * Einfaches MEMS-Mikrofon: 
 ** Das Mikrofon kann Geräusche (und in engen Grenzen Sprache und Musik) erkennen und erzeugt daraus ein analoges Spannungssignal. Das Signal kann dann mit Hilfe eines ADC (Analog-Digital Conververter) Pins digitalisiert und weiterverarbeitet werden, mehr Infos [http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 hier].
 ** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels] Beispielprogramm für Arduino zeigt die Nutzung
-* 5 Stk. Neopixel
-** 
-** https://build.particle.io/libs/neopixel/
+* 5 Stk. [https://build.particle.io/libs/neopixel/ Neopixel]
 * Lichtsensor: http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U (1)
-* Temp / Humidity: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
+* Temperatur / Luftfeutchtigkeits-Sensor: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
 ** https://github.com/adafruit/Adafruit_Si7021
 * Taster (1)
 * Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
