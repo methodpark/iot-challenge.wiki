@@ -19,6 +19,10 @@
 
 === Sensoren ===
 
+Die meisten Sensoren benötigen drei Pins, Versorgungsspannung (VCC), Masse (GND) und dann noch einen eigentlich Ausgangspin. Hier die Pinouts:
+* [https://pinout.xyz/ Raspberry Pi]
+* [https://docs.particle.io/datasheets/photon-datasheet/ Photon]
+
 * Bewegungsmelder: [http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version Datenblatt]
 ** Ein Bewegungsmelder erzeugt ein binäres (AN/AUS) Signal, sobald er in seinem Aktionsfeld eine Bewegung registriert
 ** Mehr Infos sind im [http://wiki.seeed.cc/Grove-PIR_Motion_Sensor/#with-raspberry-pi Wiki] des Herstellers zu finden
