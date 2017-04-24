@@ -26,7 +26,7 @@
 ** Beispielprogramm für Arduino auf [https://github.com/Seeed-Studio/PIR_Motion_Sensor Github]
 
 * Beschleunigungssensor: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g 
-** Mit einem Beschleunigungssensor können z.B. Bewegungsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier].
+** Mit einem Beschleunigungssensor können z.B. Bewegungsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier] und [https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout hier].
 * Einfaches MEMS-Mikrofon: 
 ** Das Mikrofon kann Geräusche (und in engen Grenzen Sprache und Musik) erkennen und erzeugt daraus ein analoges Spannungssignal. Das Signal kann dann mit Hilfe eines ADC (Analog-Digital Conververter) Pins digitalisiert und weiterverarbeitet werden, mehr Infos [http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 hier].
 ** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels Beispielprogramm] für Arduino zeigt die Nutzung, und dieses [https://docs.particle.io/guide/getting-started/examples/photon/#intro-2 Beispiel] zeigt, wie man mit dem Photon eine analoge Spannung ausliest 
