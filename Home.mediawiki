@@ -1,13 +1,24 @@
-=== Willkommen im iot-challenge-Wiki! ===
+= Willkommen im IoT-Challenge Wiki! =
 
-=== Jedes Team erhält ===
+== Jedes Team erhält ==
+
+=== Controller ===
 
 * Raspberry Pi Zero W 
+** [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card Start here]
 ** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
-** SD-Karte mit aktuellen [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
 * Adapter Mini HDMI auf HDMI  - Zum Anschluss eines Monitors an den Raspberry Pi
 * Adapter Micro USB auf USB  - Zum Anschluss von Maus und Tastatur
+
+* Photon Starter Kit (1)
+** https://docs.particle.io/guide/getting-started/intro/photon/
+** IDE https://github.com/spark/particle-dev-app
+* Photon Powershield (1)
+** https://docs.particle.io/datasheets/particle-shields/#power-shield
+
+=== Sensoren ===
+
 * Bewegungsmelder: [http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version Datenblatt]
 ** Ein Bewegungsmelder erzeugt ein binäres (AN/AUS) Signal, sobald er in seinem Aktionsfeld eine Bewegung registriert
 ** Mehr Infos sind im [http://wiki.seeed.cc/Grove-PIR_Motion_Sensor/#with-raspberry-pi Wiki] des Herstellers zu finden
@@ -18,11 +29,21 @@
 ** Mit einem Beschleunigungssensor können z.B. Bewegunsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier].
 * Einfaches MEMS-Mikrofon: 
 ** Das Mikrofon kann Geräusche (und in engen Grenzen Sprache und Musik) erkennen und erzeugt daraus ein analoges Spannungssignal. Das Signal kann dann mit Hilfe eines ADC (Analog-Digital Conververter) Pins digitalisiert und weiterverarbeitet werden, mehr Infos [http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 hier].
-** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels] Beispielprogramm für Arduino zeigt die Nutzung
-* 5 Stk. [https://build.particle.io/libs/neopixel/ Neopixel]
-* Lichtsensor: http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U (1)
-* Temperatur / Luftfeutchtigkeits-Sensor: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
+** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels Beispielprogramm] für Arduino zeigt die Nutzung, und dieses [https://docs.particle.io/guide/getting-started/examples/photon/#intro-2 Beispiel] zeigt, wie man mit dem Photon eine analoge Spannung ausliest 
+
+* Lichtsensor (1)
+** Ein Lichtsensor ([ http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U Infos] gibt ein analoges Spannungssignal als Funktion der gemessenen Lichtmenge (dunkel, hell, richtig hell) aus
+
+
+* Temp / Humidity: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
 ** https://github.com/adafruit/Adafruit_Si7021
+
+=== Aktoren === 
+
+* 5 Stk. Neopixel
+** 
+** https://build.particle.io/libs/neopixel/
+
 * Taster (1)
 * Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
 ** http://www.planetarduino.org/?cat=37
@@ -30,36 +51,48 @@
 * OLED: http://www.exp-tech.de/0-96-inch-oled-a (1)
 ** http://www.waveshare.com/wiki/0.96inch_OLED_(A)
 ** https://arduino.stackexchange.com/questions/4263/need-help-hooking-up-an-oled-display bzw. https://github.com/TheSauceMan/u8glib-particle/tree/master/firmware
+
+=== Diverses === 
+
 * Breadboard groß (1)
-* Photon Starter Kit (1)
-** https://docs.particle.io/guide/getting-started/intro/photon/
-** IDE https://github.com/spark/particle-dev-app
-* Photon Powershield (1)
-** https://docs.particle.io/datasheets/particle-shields/#power-shield
 
-=== Im Pool ===
 
-* Raspberry Pi Zero W (2)
-* Netzteil Pi (2)
-* Pi Kamera (2)
-** https://www.raspberrypi.org/learning/getting-started-with-picamera/
-* Pi Kamera Bereitbandkabel (2)
-* Adapter Mini HDMI auf HDMI (2)
-* Adapter Micro USB auf USB (2)
-* Gehäuse Pi (2)
-* SD 16 GB (2)
-* HDMI Kabel (2)
-* Bewegungssensor: http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version (2)
-* Accelerometer: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g (2)
-* Mikrofon: http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 (2)
-* Lichtsensor: http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U (2)
-* Temp / Humidity: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (2)
-* Taster (5)
-* Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (2)
-* Rotary Switch: http://www.exp-tech.de/mini-8-way-rotary-selector-switch-sp8t?___SID=U (2)
-* OLED: http://www.exp-tech.de/0-96-inch-oled-a (2)
-* Breadboard groß (2)
+== Im Pool ==
+
+Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
+
+=== Controller ===
+
+* Raspberry Pi Zero W mit Netzteil und Adaptern (HDMI, USB) (2)
+** Gehäuse Pi (2)
+** HDMI Kabel (2)
+** Micro-SD Speicherkarte, 16 GB (2)
+
 * Photon (1)
-* Intel Genuino (1)
-* Genuino
+* Intel Genuino (1) 
+** Das Genuino ist ein leistungsfähiger Arduino-Clone auf dem Arduino-Sketches aus dem Internet direkt lauffähig sein sollten
+
+=== Amazon Echo Dot ===
+
 * Amazon Echo Dot (1)
+** Mit dem [https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=202011640 Amazon Echo Dot] kann ein sprachbasiertes User Interface umgesetzt werden
+** Beispielprojekt mit Echo Dot und Photon auf [https://www.hackster.io/patriot-iot/alexa-controlled-photon-project-without-alexa-coding-f47d84?ref=part&ref_id=19955&offset=1 hackster.io]
+
+
+=== Pi Kamera ===
+
+* Pi Kamera mit Anschlusskabel (2)
+** Mit der Raspi Kamera können sowohl Bilder als auch Videos aufgezeichnet werden. Ein Einführung in die Programmierung gibt es [https://www.raspberrypi.org/learning/getting-started-with-picamera/ hier]
+
+=== Sensoren/Aktoren wie in den Teamkits ===
+
+* Bewegungssensor wie im Teamkit (2)
+* Accelerometer (2)
+* Mikrofon (2)
+* Lichtsensor  (2)
+* Temperatur / Luftfeuchte (2)
+* Taster (5)
+* Buzzer (2)
+* Rotary Switch (2)
+* OLED (2)
+* Breadboard groß (2)
