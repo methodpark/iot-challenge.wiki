@@ -42,7 +42,7 @@ Folgende Sensoren befinden sich in jedem Kit:
 
 * Lichtsensor (1)
 ** Ein Lichtsensor ([ http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U Infos] gibt ein analoges Spannungssignal als Funktion der gemessenen Lichtmenge (dunkel, hell, richtig hell) aus
-
+** - auf GND, + auf 3,3V und OUT an einen Analog Pin (z.b. A0)
 * Temperatur-/Luftfeuchtigkeitssensor: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
 ** https://github.com/adafruit/Adafruit_Si7021
 
