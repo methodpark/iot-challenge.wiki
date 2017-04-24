@@ -2,21 +2,27 @@
 
 === Jedes Team erhält ===
 
-* Raspberry Pi Zero W (1)
+
+
+* Raspberry Pi Zero W 
 ** [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card Start here]
 ** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
-* Netzteil Pi (1)
-* Adapter Mini HDMI auf HDMI (1)
-* Adapter Micro USB auf USB (1)
+* Netzteil Pi 
+* Adapter Mini HDMI auf HDMI  - Zum Anschluss eines Monitors an den Raspberry Pi
+* Adapter Micro USB auf USB  - Zum Anschluss von Maus und Tastatur
 * Bewegungsmelder: [http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version Datenblatt]
+** Ein Bewegungsmelder erzeugt ein binäres (AN/AUS) Signal, sobald er in seinem Aktionsfeld eine Bewegung registriert
 ** Mehr Infos sind im [http://wiki.seeed.cc/Grove-PIR_Motion_Sensor/#with-raspberry-pi Wiki] des Herstellers zu finden
 ** https://www.raspberrypi.org/learning/parent-detector/worksheet/
 ** Beispielprogramm auf [https://github.com/Seeed-Studio/PIR_Motion_Sensor Github]
 
-* Beschleunigungssensor: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g (1)
-** https://github.com/adafruit/Adafruit_LIS3DH
-* Mikrofon: http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 (1)
-* Neoxpixel (5)
+* Beschleunigungssensor: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g 
+** Mit einem Beschleunigungssensor können z.B. Bewegunsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier].
+* Einfaches MEMS-Mikrofon: 
+** Das Mikrofon kann Geräusche (und in engen Grenzen Sprache und Musik) erkennen und erzeugt daraus ein analoges Spannungssignal. Das Signal kann dann mit Hilfe eines ADC (Analog-Digital Conververter) Pins digitalisiert und weiterverarbeitet werden, mehr Infos [http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 hier].
+** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels] Beispielprogramm für Arduino zeigt die Nutzung
+* 5 Stk. Neopixel
+** 
 ** https://build.particle.io/libs/neopixel/
 * Lichtsensor: http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U (1)
 * Temp / Humidity: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
