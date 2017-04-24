@@ -6,7 +6,7 @@
 
 * [https://www.raspberrypi.org/products/pi-zero-w/ Raspberry Pi Zero W]
 ** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
-** SD-Karte mit aktuellen [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
+** SD-Karte mit aktuellem [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
 * Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
 * Adapter Micro USB auf USB - Zum Anschluss von Maus und Tastatur
@@ -22,8 +22,8 @@
 * Bewegungsmelder: [http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version Datenblatt]
 ** Ein Bewegungsmelder erzeugt ein binäres (AN/AUS) Signal, sobald er in seinem Aktionsfeld eine Bewegung registriert
 ** Mehr Infos sind im [http://wiki.seeed.cc/Grove-PIR_Motion_Sensor/#with-raspberry-pi Wiki] des Herstellers zu finden
-** https://www.raspberrypi.org/learning/parent-detector/worksheet/
-** Beispielprogramm auf [https://github.com/Seeed-Studio/PIR_Motion_Sensor Github]
+** Beispiel für den Pi: https://www.raspberrypi.org/learning/parent-detector/worksheet/
+** Beispielprogramm für Arduino auf [https://github.com/Seeed-Studio/PIR_Motion_Sensor Github]
 
 * Beschleunigungssensor: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g 
 ** Mit einem Beschleunigungssensor können z.B. Bewegungsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier].
@@ -39,9 +39,9 @@
 
 === Aktoren === 
 
-* 5 Stk. Neopixel [https://build.particle.io/libs/neopixel/ Neopixel]
+* 5 Stk. [https://build.particle.io/libs/neopixel/ Neopixel]
 * Taster (1)
-* Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
+* Piezo-Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
 ** [http://www.planetarduino.org/?cat=37 Kleines Arduino Beispiel]
 * Rotary Switch: http://www.exp-tech.de/mini-8-way-rotary-selector-switch-sp8t?___SID=U (1)
 * OLED: http://www.exp-tech.de/0-96-inch-oled-a (1)
