@@ -38,7 +38,7 @@ Folgende Sensoren befinden sich in jedem Kit:
 ** Particle library (und Beschreibung der Verkabelung): https://github.com/rickkas7/LIS3DH (ist in der Particle Library vorhanden, einfach nach lis3dh suchen! Inkl. den Beispielen!)
 * Einfaches MEMS-Mikrofon: 
 ** Das Mikrofon kann Geräusche (und in engen Grenzen Sprache und Musik) erkennen und erzeugt daraus ein analoges Spannungssignal. Das Signal kann dann mit Hilfe eines ADC (Analog-Digital Conververter) Pins digitalisiert und weiterverarbeitet werden, mehr Infos [http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 hier].
-** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels Beispielprogramm] für Arduino zeigt die Nutzung, und dieses [https://docs.particle.io/guide/getting-started/examples/photon/#intro-2 Beispiel] zeigt, wie man mit dem Photon eine analoge Spannung ausliest 
+** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels Beispielprogramm] für Arduino zeigt die Nutzung (beim Particle einfach A0 als Argument fuer analogRead() angeben), und dieses [https://docs.particle.io/guide/getting-started/examples/photon/#intro-2 Beispiel] zeigt, wie man mit dem Photon eine analoge Spannung ausliest 
 
 * Lichtsensor (1)
 ** Ein Lichtsensor ([ http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U Infos] gibt ein analoges Spannungssignal als Funktion der gemessenen Lichtmenge (dunkel, hell, richtig hell) aus
