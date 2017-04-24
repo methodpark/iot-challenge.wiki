@@ -4,13 +4,12 @@
 
 === Controller ===
 
-* Raspberry Pi Zero W 
-** [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card SD Karte mit aktuellem Raspbian liegt bei]
+* [https://www.raspberrypi.org/products/pi-zero-w/ Raspberry Pi Zero W]
 ** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
 ** SD-Karte mit aktuellen [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
-* Adapter Mini HDMI auf HDMI  - Zum Anschluss eines Monitors an den Raspberry Pi
-* Adapter Micro USB auf USB  - Zum Anschluss von Maus und Tastatur
+* Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
+* Adapter Micro USB auf USB - Zum Anschluss von Maus und Tastatur
 
 * Photon Starter Kit (1)
 ** https://docs.particle.io/guide/getting-started/intro/photon/
@@ -27,7 +26,7 @@
 ** Beispielprogramm auf [https://github.com/Seeed-Studio/PIR_Motion_Sensor Github]
 
 * Beschleunigungssensor: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g 
-** Mit einem Beschleunigungssensor können z.B. Bewegunsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier].
+** Mit einem Beschleunigungssensor können z.B. Bewegungsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier].
 * Einfaches MEMS-Mikrofon: 
 ** Das Mikrofon kann Geräusche (und in engen Grenzen Sprache und Musik) erkennen und erzeugt daraus ein analoges Spannungssignal. Das Signal kann dann mit Hilfe eines ADC (Analog-Digital Conververter) Pins digitalisiert und weiterverarbeitet werden, mehr Infos [http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 hier].
 ** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels Beispielprogramm] für Arduino zeigt die Nutzung, und dieses [https://docs.particle.io/guide/getting-started/examples/photon/#intro-2 Beispiel] zeigt, wie man mit dem Photon eine analoge Spannung ausliest 
@@ -35,8 +34,7 @@
 * Lichtsensor (1)
 ** Ein Lichtsensor ([ http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U Infos] gibt ein analoges Spannungssignal als Funktion der gemessenen Lichtmenge (dunkel, hell, richtig hell) aus
 
-
-* Temp / Humidity: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
+* Temperatur-/Luftfeuchtigkeitssensor: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
 ** https://github.com/adafruit/Adafruit_Si7021
 
 === Aktoren === 
