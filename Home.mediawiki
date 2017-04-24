@@ -5,7 +5,7 @@
 === Controller ===
 
 * [https://www.raspberrypi.org/products/pi-zero-w/ '''Raspberry Pi Zero W''']
-** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
+** [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ GPIO Lib fuer den Pi Zero, mit ganz vielen [https://gpiozero.readthedocs.io/en/stable/recipes.html Beispiel]
 ** SD-Karte mit aktuellem [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
 * Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
@@ -39,7 +39,9 @@
 
 === Aktoren === 
 
-* 5 Stk. [https://build.particle.io/libs/neopixel/ Neopixel]
+* 5 Stk. [https://www.adafruit.com/product/1938 Neopixel]
+** Support für Particle ist vorhanden: https://build.particle.io/libs/neopixel/
+** GPIO-Beispiel fuer den Pi: https://gpiozero.readthedocs.io/en/stable/recipes.html#full-color-led
 * Taster (1)
 * Piezo-Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
 ** [http://www.planetarduino.org/?cat=37 Kleines Arduino Beispiel]
