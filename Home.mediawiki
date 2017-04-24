@@ -4,14 +4,14 @@
 
 === Controller ===
 
-* [https://www.raspberrypi.org/products/pi-zero-w/ Raspberry Pi Zero W]
+* [https://www.raspberrypi.org/products/pi-zero-w/ '''Raspberry Pi Zero W''']
 ** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
 ** SD-Karte mit aktuellem [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
 * Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
 * Adapter Micro USB auf USB - Zum Anschluss von Maus und Tastatur
 
-* Photon Starter Kit (1)
+* '''Photon Starter Kit''' (1)
 ** https://docs.particle.io/guide/getting-started/intro/photon/
 ** IDE https://github.com/spark/particle-dev-app
 * Photon Powershield (1)
