@@ -5,7 +5,7 @@
 === Controller ===
 
 * Raspberry Pi Zero W 
-** [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card Start here]
+** [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card SD Karte mit aktuellem Raspbian liegt bei]
 ** GPIO Lib fuer den Pi Zero: [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ link]
 ** SD-Karte mit aktuellen [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
 * Netzteil Pi 
@@ -41,13 +41,10 @@
 
 === Aktoren === 
 
-* 5 Stk. Neopixel
-** 
-** https://build.particle.io/libs/neopixel/
-
+* 5 Stk. Neopixel [https://build.particle.io/libs/neopixel/ Neopixel]
 * Taster (1)
 * Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
-** http://www.planetarduino.org/?cat=37
+** [http://www.planetarduino.org/?cat=37 Kleines Arduino Beispiel]
 * Rotary Switch: http://www.exp-tech.de/mini-8-way-rotary-selector-switch-sp8t?___SID=U (1)
 * OLED: http://www.exp-tech.de/0-96-inch-oled-a (1)
 ** http://www.waveshare.com/wiki/0.96inch_OLED_(A)
