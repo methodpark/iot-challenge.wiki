@@ -29,7 +29,10 @@ Folgende Sensoren befinden sich in jedem Kit:
 ** Mehr Infos sind im [http://wiki.seeed.cc/Grove-PIR_Motion_Sensor/#with-raspberry-pi Wiki] des Herstellers zu finden
 ** Beispiel für den Pi: https://www.raspberrypi.org/learning/parent-detector/worksheet/
 ** Beispielprogramm für Arduino auf [https://github.com/Seeed-Studio/PIR_Motion_Sensor Github]
-
+** Verkabelung:
+*** GND mit GND
+*** VCC mit einem 3v3 oder 5v Pin
+*** OUT mit D0 (Particle) oder GPIO-Pin 4 (Raspberry)
 * Beschleunigungssensor: http://www.exp-tech.de/adafruit-lis3dh-triple-axis-accelerometer-2g-4g-8g-16g 
 ** Mit einem Beschleunigungssensor können z.B. Bewegungsmuster (Ruhen, Gehen, Rennen) erkannt werden oder auch wenn etwas fällt, hart aufschlägt oder starken Vibrationen ausgesetzt ist, mehr Infos [https://github.com/adafruit/Adafruit_LIS3DH hier] und [https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout hier].
 ** Particle library (und Beschreibung der Verkabelung): https://github.com/rickkas7/LIS3DH (ist in der Particle Library vorhanden, einfach nach lis3dh suchen! Inkl. den Beispielen!)
