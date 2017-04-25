@@ -24,7 +24,7 @@ Sensoren erzeugen aus einer Messgröße (Gewicht, Temperatur, Position, ...) ein
 
 Die analogen Sensoren benötigen drei Pins, Versorgungsspannung (VCC), Masse (GND) und dann noch einen eigentlich Ausgangspin mit dem analogen(kontinuierlichen) Spannungssignal. Der Signalpin wird dann an einen Analog/Digital-Wandlerpin des Controllers angeschlossen. '''Wichtig!:''' Der Raspi hat keinen ADC-Pin, d.h. diese Sensoren funktionieren nur mit dem Photon. 
 
-Die digitalen Sensoren sind im Grunde schon wieder kleine Computer, die den gemessenen Wert als Folge von Nullen und Einsen übertragen. Hierzu wird ein Protokoll benötigt um die Daten im Controller wieder richtig deuten zu können. Das heute mit Abstand gängigste Übertragungsprotokoll für Sensoren ist I2C (sprich: I-Quadrat-C) und benötigt 4 Pins: VCC, GND wie gehabt sowie CLK (clock oder takt) und SDA (serial data, die eigentlichen Nullen und Einsen). Diese Sensoren können sowohl am Raspi und am Photon eingesetzt werden, wenn die entsprechenden '''Pinouts''' beachtet werden:
+Die digitalen Sensoren sind im Grunde schon wieder kleine Computer, die den gemessenen Wert als Folge von Nullen und Einsen übertragen. Hierzu wird ein Protokoll benötigt um die Daten im Controller wieder richtig deuten zu können. Das heute mit Abstand gängigste Übertragungsprotokoll für Sensoren ist I2C (sprich: I-Quadrat-C) und benötigt 4 Pins: VCC, GND wie gehabt sowie SCL (clock oder takt) und SDA (serial data, die eigentlichen Nullen und Einsen). Diese Sensoren können sowohl am Raspi und am Photon eingesetzt werden, wenn die entsprechenden '''Pinouts''' beachtet werden:
 * [https://pinout.xyz/ Raspberry Pi] pinout
 * [https://docs.particle.io/datasheets/photon-datasheet/#pin-and-button-definition Photon] pinout
 
@@ -52,18 +52,30 @@ Folgende Sensoren befinden sich in jedem Kit:
 ** https://github.com/adafruit/Adafruit_Si7021, ist auch in der Particle Library, einfach das SI7021.INO Beispiel aus der "ADAFRUIT_SI7021" Library verwenden
 ** SDA auf D0 und SCL auf D1
 
+* '''Taster'''
+** Einfacher 'Push'-Button der nur einen GPIO braucht um einen Tastendruck registrieren zu können
+* '''Drehschalter''': [http://www.exp-tech.de/mini-8-way-rotary-selector-switch-sp8t?___SID=U Infos]
+** Der Lautstärkeregler bei den meisten Autoradios ist ein Drehschalter
+
 === Aktoren === 
 
-* 5 Stk. [https://www.adafruit.com/product/1938 Neopixel]
+Aktoren sind das Gegenstück zu Sensoren und setzen eine digitale Information oder Anweisung in etwas 'reales' um. Das kann etwas so einfaches wie ein Licht sein oder ein Lautsprecher. Auch Motoren um Dinge bewegen zu können, zählen zu den Aktoren wie auch Displays oder Heizplatten usw. 
+
+Wie schon bei den Sensoren gibt es wieder verschiedene Arten. Am einfachsten sind einfache AN/AUS Aktoren wie Lampen oder einfache Motoren. Etwas aufwändiger sind solche die wieder mit einem Protokoll angesprochen werden (Neopixel) oder die zu Betrieb eine analoge Spannung brauchen (Lautsprecher).
+
+
+* 5 Stk '''[https://www.adafruit.com/product/1938 Neopixel]'''
+** Neopixel sind farbige LEDs deren Farbe und Helligkeit frei prgrammiert werden kann
 ** Support für Particle ist vorhanden: https://build.particle.io/libs/neopixel/
 ** GPIO-Beispiel fuer den Pi: https://gpiozero.readthedocs.io/en/stable/recipes.html#full-color-led
-* Taster (1)
-* Piezo-Buzzer: http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U (5)
+
+* '''Piezo-Buzzer''': http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U
+** Damit kann ein Warnton erzeugt werden 
 ** [http://www.planetarduino.org/?cat=37 Kleines Arduino Beispiel]
-* Rotary Switch: http://www.exp-tech.de/mini-8-way-rotary-selector-switch-sp8t?___SID=U (1)
-* OLED: http://www.exp-tech.de/0-96-inch-oled-a (1)
-** http://www.waveshare.com/wiki/0.96inch_OLED_(A)
-** https://arduino.stackexchange.com/questions/4263/need-help-hooking-up-an-oled-display bzw. https://github.com/TheSauceMan/u8glib-particle/tree/master/firmware
+
+* '''OLED''': http://www.exp-tech.de/0-96-inch-oled-a [http://www.waveshare.com/wiki/0.96inch_OLED_(A) Infos]
+** OLEDs sind kleine Displays wie z.B. in Fitness-Trackern die Text oder kleine Grafiken einfarbig darstellen können
+** [https://arduino.stackexchange.com/questions/4263/need-help-hooking-up-an-oled-display Beispiel 1] bzw. https://github.com/TheSauceMan/u8glib-particle/tree/master/firmware [Beispiel 2] zeigen den Betrieb am Photon
 
 === Diverses === 
 
