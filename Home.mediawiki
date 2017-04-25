@@ -21,7 +21,7 @@
 
 Die meisten Sensoren benötigen drei Pins, Versorgungsspannung (VCC), Masse (GND) und dann noch einen eigentlich Ausgangspin. Hier die Pinouts:
 * [https://pinout.xyz/ Raspberry Pi]
-* [https://docs.particle.io/datasheets/photon-datasheet/ Photon]
+* [https://docs.particle.io/datasheets/photon-datasheet/#pin-and-button-definition Photon]
 
 Folgende Sensoren befinden sich in jedem Kit:
 * Bewegungsmelder: [http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version Datenblatt]
