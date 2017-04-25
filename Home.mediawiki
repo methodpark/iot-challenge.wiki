@@ -44,7 +44,7 @@ Folgende Sensoren befinden sich in jedem Kit:
 ** Ein Lichtsensor ([ http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U Infos] gibt ein analoges Spannungssignal als Funktion der gemessenen Lichtmenge (dunkel, hell, richtig hell) aus
 ** - auf GND, + auf 3,3V und OUT an einen Analog Pin (z.b. A0)
 * Temperatur-/Luftfeuchtigkeitssensor: http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board (1)
-** https://github.com/adafruit/Adafruit_Si7021 (ist auch in der Particle Library!)
+** https://github.com/adafruit/Adafruit_Si7021, ist auch in der Particle Library, einfach das SI7021.INO Beispiel aus der "ADAFRUIT_SI7021" Library verwenden
 ** SDA auf D0 und SCL auf D1
 
 === Aktoren === 
