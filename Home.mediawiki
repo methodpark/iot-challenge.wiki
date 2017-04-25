@@ -7,21 +7,26 @@
 * [https://www.raspberrypi.org/products/pi-zero-w/ '''Raspberry Pi Zero W''']
 ** [https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/ GPIO Lib fuer den Pi Zero], mit ganz vielen [https://gpiozero.readthedocs.io/en/stable/recipes.html Beispielen]
 ** SD-Karte mit aktuellem [https://learn.adafruit.com/introducing-the-raspberry-pi-zero/setting-up-your-sd-card  Raspbian] liegt bei
-* Netzteil Pi 
-* Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
-* Adapter Micro USB auf USB - Zum Anschluss von Maus und Tastatur
+** Netzteil Pi - Stromversorgung für den Pi
+** Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
+** Adapter Micro USB auf USB - Zum Anschluss von Maus und Tastatur
 
 * '''Photon Starter Kit''' (1)
 ** https://docs.particle.io/guide/getting-started/intro/photon/
 ** IDE https://github.com/spark/particle-dev-app
-* Photon Powershield (1)
+* '''Photon Powershield''' (1)
+** Mit dem Powershield kann das Photon mit USB oder einem Netzteil mit Strom versorgt werden. Zusätzlich kann ein keiner LiPo 3.7V Akku angeschlossen werden, der bei externer Spannungsversorgung geladen wird
 ** https://docs.particle.io/datasheets/particle-shields/#power-shield
 
 === Sensoren ===
 
-Die meisten Sensoren benötigen drei Pins, Versorgungsspannung (VCC), Masse (GND) und dann noch einen eigentlich Ausgangspin. Hier die Pinouts:
-* [https://pinout.xyz/ Raspberry Pi]
-* [https://docs.particle.io/datasheets/photon-datasheet/#pin-and-button-definition Photon]
+Sensoren erzeugen aus einer Messgröße (Gewicht, Temperatur, Position, ...) eine elektrische Information. Grundsätzlich unterscheidet man dabei analoge und digitale Sensoren. 
+
+Die analogen Sensoren benötigen drei Pins, Versorgungsspannung (VCC), Masse (GND) und dann noch einen eigentlich Ausgangspin mit dem analogen(kontinuierlichen) Spannungssignal. Der Signalpin wird dann an einen Analog/Digital-Wandlerpin des Controllers angeschlossen. '''Wichtig!:''' Der Raspi hat keinen ADC-Pin, d.h. diese Sensoren funktionieren nur mit dem Photon. 
+
+Die digitalen Sensoren sind im Grunde schon wieder kleine Computer, die den gemessenen Wert als Folge von Nullen und Einsen übertragen. Hierzu wird ein Protokoll benötigt um die Daten im Controller wieder richtig deuten zu können. Das heute mit Abstand gängigste Übertragungsprotokoll für Sensoren ist I2C (sprich: I-Quadrat-C) und benötigt 4 Pins: VCC, GND wie gehabt sowie CLK (clock oder takt) und SDA (serial data, die eigentlichen Nullen und Einsen). Diese Sensoren können sowohl am Raspi und am Photon eingesetzt werden, wenn die entsprechenden '''Pinouts''' beachtet werden:
+* [https://pinout.xyz/ Raspberry Pi] pinout
+* [https://docs.particle.io/datasheets/photon-datasheet/#pin-and-button-definition Photon] pinout
 
 Folgende Sensoren befinden sich in jedem Kit:
 * Bewegungsmelder: [http://www.exp-tech.de/seeed-studio-pir-motion-sensor-large-lens-version Datenblatt]
