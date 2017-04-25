@@ -44,13 +44,13 @@ Folgende Sensoren befinden sich in jedem Kit:
 * Einfaches '''MEMS-Mikrofon''': 
 ** Das Mikrofon kann Geräusche (und in engen Grenzen Sprache und Musik) erkennen und erzeugt daraus ein analoges Spannungssignal. Das Signal kann dann mit Hilfe eines ADC (Analog-Digital Conververter) Pins digitalisiert und weiterverarbeitet werden, mehr Infos [http://www.exp-tech.de/adafruit-silicon-mems-microphone-breakout-spw2430 hier].
 ** Ein [https://learn.adafruit.com/adafruit-microphone-amplifier-breakout/measuring-sound-levels Beispielprogramm] für Arduino zeigt die Nutzung (beim Particle einfach A0 als Argument fuer analogRead() angeben), und dieses [https://docs.particle.io/guide/getting-started/examples/photon/#intro-2 Beispiel] zeigt, wie man mit dem Photon eine analoge Spannung ausliest 
-
+** Verkabelung: DC auf A0
 * '''Lichtsensor''' 
 ** Ein Lichtsensor ([ http://www.exp-tech.de/adafruit-als-pt19-analog-light-sensor-breakout?___SID=U Infos] gibt ein analoges Spannungssignal als Funktion der gemessenen Lichtmenge (dunkel, hell, richtig hell) aus
 ** - auf GND, + auf 3,3V und OUT an einen Analog Pin (z.b. A0)
 * '''Temperatur-/Luftfeuchtigkeitssensor''': http://www.exp-tech.de/adafruit-si7021-temperature-humidity-sensor-breakout-board
 ** https://github.com/adafruit/Adafruit_Si7021, ist auch in der Particle Library, einfach das SI7021.INO Beispiel aus der "ADAFRUIT_SI7021" Library verwenden
-** SDA auf D0 und SCL auf D1
+** Verkabelung: SDA auf D0 und SCL auf D1
 
 * '''Taster'''
 ** Einfacher 'Push'-Button der nur einen GPIO braucht um einen Tastendruck registrieren zu können
