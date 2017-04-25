@@ -13,7 +13,7 @@
 
 * '''Photon Starter Kit''' (1)
 ** https://docs.particle.io/guide/getting-started/intro/photon/
-** IDE https://github.com/spark/particle-dev-app
+** IDE https://github.com/spark/particle-dev-app (benoetigt den Editor [https://github.com/atom/atom Atom])
 * '''Photon Powershield''' (1)
 ** Mit dem Powershield kann das Photon mit USB oder einem Netzteil mit Strom versorgt werden. Zusätzlich kann ein keiner LiPo 3.7V Akku angeschlossen werden, der bei externer Spannungsversorgung geladen wird
 ** https://docs.particle.io/datasheets/particle-shields/#power-shield
