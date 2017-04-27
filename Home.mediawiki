@@ -129,4 +129,3 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 * Breadboard groß (2)
 * Micro-USB-Kabel (1)
 * 8GB SD-Karte (1)
-* 16GB SD-Karte (2)
