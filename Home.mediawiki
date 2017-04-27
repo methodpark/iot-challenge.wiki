@@ -113,6 +113,7 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 === Sensoren/Aktoren wie in den Teamkits ===
 
 * Bewegungssensor wie im Teamkit (2)
+* '''NFC Leser''' [https://www.adafruit.com/product/364 PN532] (2) (auch in der Particle library unterstuetzt!)
 * Accelerometer (2)
 * Mikrofon (2)
 * Lichtsensor  (2)
@@ -124,3 +125,4 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 * Breadboard groß (2)
 * Micro-USB-Kabel (1)
 * 8GB SD-Karte (1)
+* 16GB SD-Karte (2)
