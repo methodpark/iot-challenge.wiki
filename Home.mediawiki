@@ -10,6 +10,7 @@
 ** Netzteil Pi - Stromversorgung für den Pi
 ** Adapter Mini HDMI auf HDMI - Zum Anschluss eines Monitors an den Raspberry Pi
 ** Adapter Micro USB auf USB - Zum Anschluss von Maus und Tastatur
+** Micro-USB-Kabel
 
 * '''Photon Starter Kit''' (1)
 ** https://docs.particle.io/guide/getting-started/intro/photon/
