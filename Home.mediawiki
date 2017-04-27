@@ -122,3 +122,5 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 * Rotary Switch (2)
 * OLED (2)
 * Breadboard groß (2)
+* Micro-USB-Kabel (1)
+* 8GB SD-Karte (1)
