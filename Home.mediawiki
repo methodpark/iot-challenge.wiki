@@ -70,6 +70,7 @@ Wie schon bei den Sensoren gibt es wieder verschiedene Arten. Am einfachsten sin
 ** Support für Particle ist vorhanden: https://build.particle.io/libs/neopixel/
 ** GPIO-Beispiel fuer den Pi: https://gpiozero.readthedocs.io/en/stable/recipes.html#full-color-led
 ** '''Particle benoetigt Spannungswandler'''. Der Particle liefert nur 3,3V Spannung, die LED braucht allerdings zwingend 5V. Ein [https://www.sparkfun.com/datasheets/Components/LD1117V33.pdf 3,3 auf 5V Spannungswandler] liegt bei.
+** Pinout: https://cdn-shop.adafruit.com/1200x900/1938-05.jpg
 
 * '''Piezo-Buzzer''': http://www.exp-tech.de/piezo-buzzer-ps1240?___SID=U
 ** Damit kann ein Warnton erzeugt werden 
