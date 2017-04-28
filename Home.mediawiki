@@ -141,3 +141,4 @@ Um Daten vom Particle "runter" zu kriegen, kann man entweder die eingebaute "Pub
 
 ==== MQTT ====
 
+Mit MQTT kann man Nachrichten mit Sensorinformationen an einen MQTT-Broker verschicken, und andere Geraete koennen diese Nachrichten abonnieren. Particle bringt eine MQTT-Bibliothek mit (siehe das Temperature-Beispiel im Repository). Und der Raspberry Pi hat einen "mosquitto" MQTT-Server installiert und mittels Node-RED kann man bestimmte Aktionen auf der Basis verschiedener MQTT-Nachrichten einleiten.
