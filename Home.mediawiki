@@ -131,3 +131,13 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 * Breadboard groß (2)
 * Micro-USB-Kabel (1)
 * 8GB SD-Karte (1)
+
+
+=== (Sensor-)Daten austauschen ===
+
+==== Webhooks ====
+
+Um Daten vom Particle "runter" zu kriegen, kann man entweder die eingebaute "Publish"-Funktionalitaet mit [https://docs.particle.io/guide/tools-and-features/webhooks/ Webhooks verwenden]. Damit kann man ganz einfach Werte in die "Particle Cloud" schicken und im Webinterface bestimmte Aktionen ausfuehren, oder URLs aufrufen, oder anderes.
+
+==== MQTT ====
+
