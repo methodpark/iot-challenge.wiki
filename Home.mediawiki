@@ -137,8 +137,8 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 
 === Webhooks ===
 
-Um Daten vom Particle "runter" zu kriegen, kann man entweder die eingebaute "Publish"-Funktionalitaet mit [https://docs.particle.io/guide/tools-and-features/webhooks/ Webhooks verwenden]. Damit kann man ganz einfach Werte in die "Particle Cloud" schicken und im Webinterface bestimmte Aktionen ausfuehren, oder URLs aufrufen, oder anderes.
+Um Daten vom Particle "runter" zu kriegen, kann man zum einen die eingebaute "Publish"-Funktionalität mit [https://docs.particle.io/guide/tools-and-features/webhooks/ Webhooks verwenden]. Damit kann man ganz einfach Werte und Daten in die "Particle Cloud" schicken und im [https://console.particle.io/integrations/webhooks/create Webinterface] bestimmte Aktionen konfigurieren, bzw. bestimmte REST-Aufrufe auf bestimmte URLs auszuführen.
 
 === MQTT ===
 
-Mit MQTT kann man Nachrichten mit Sensorinformationen an einen MQTT-Broker verschicken, und andere Geraete koennen diese Nachrichten abonnieren. Particle bringt eine MQTT-Bibliothek mit (siehe das Temperature-Beispiel im Repository). Und der Raspberry Pi hat einen "mosquitto" MQTT-Server installiert und mittels Node-RED kann man bestimmte Aktionen auf der Basis verschiedener MQTT-Nachrichten einleiten.
+MQTT ist quasi *das* IoT-Protokoll, genau dafuer gedacht, um Sensordaten unter Maschinen auszutauschen. Mit MQTT kann man Nachrichten mit Sensorinformationen an einen MQTT-Broker verschicken, und andere Geräte können diese Nachrichten abonnieren. Particle bringt eine MQTT-Bibliothek mit (siehe das Temperature-Beispiel im Repository!). Und der Raspberry Pi hat einen [https://mosquitto.org/documentation/ mosquitto MQTT-Server] installiert und mittels [https://nodered.org/ Node-RED] kann man bestimmte Aktionen auf der Basis verschiedener MQTT-Nachrichten einleiten.
