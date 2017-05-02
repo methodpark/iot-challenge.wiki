@@ -133,12 +133,12 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 * 8GB SD-Karte (1)
 
 
-=== (Sensor-)Daten austauschen ===
+== (Sensor-)Daten austauschen ==
 
-==== Webhooks ====
+=== Webhooks ===
 
 Um Daten vom Particle "runter" zu kriegen, kann man entweder die eingebaute "Publish"-Funktionalitaet mit [https://docs.particle.io/guide/tools-and-features/webhooks/ Webhooks verwenden]. Damit kann man ganz einfach Werte in die "Particle Cloud" schicken und im Webinterface bestimmte Aktionen ausfuehren, oder URLs aufrufen, oder anderes.
 
-==== MQTT ====
+=== MQTT ===
 
 Mit MQTT kann man Nachrichten mit Sensorinformationen an einen MQTT-Broker verschicken, und andere Geraete koennen diese Nachrichten abonnieren. Particle bringt eine MQTT-Bibliothek mit (siehe das Temperature-Beispiel im Repository). Und der Raspberry Pi hat einen "mosquitto" MQTT-Server installiert und mittels Node-RED kann man bestimmte Aktionen auf der Basis verschiedener MQTT-Nachrichten einleiten.
