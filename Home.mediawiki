@@ -94,6 +94,13 @@ Wie schon bei den Sensoren gibt es wieder verschiedene Arten. Am einfachsten sin
 
 * Breadboard groß (1) + ein Satz Kabel (Männlich auf Männlich)
 ** https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard
+* 5 LEDs (weiss, gruen, gelb, rot, blau)
+* Widerstaende:
+* 5x 220 Ohm
+* 2x 330 Ohm
+* 2x 3 kOhm
+* 2x 2 kOhm
+* 2x 1 kOhm
 
 == Im Pool ==
 
