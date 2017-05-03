@@ -1,5 +1,20 @@
 = Willkommen im IoT-Challenge Wiki! =
 
+== Kontakt ==
+
+=== Mail ===
+
+Wir stehen über die folgende Mailadresse für Fragen zur Verfügung: info@iot-challenge.rocks
+
+=== Sprechstunde ===
+
+Folgende Sprechstunden-Termine sind festgesetzt:
+* Dienstag 09.05.
+* Donnerstag 11.05.
+* Montag 15.05.
+
+Die Sprechstunden finden in den Räumlichkeiten von Method Park, Wetterkreuz 19a, in Erlangen statt.
+
 == Jedes Team erhält ==
 
 === Controller ===
