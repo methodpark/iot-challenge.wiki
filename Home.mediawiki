@@ -133,6 +133,10 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 ** [https://www.adafruit.com/product/364 PN532]
 ** auch in der Particle library unterstuetzt!
 
+=== Schrittmotoren ===
+
+* [http://www.instructables.com/id/Control-DC-and-stepper-motors-with-L298N-Dual-Moto/ L298N Motortreiber] (3)
+
 === Sensoren/Aktoren wie in den Teamkits ===
 
 * Bewegungssensor wie im Teamkit (2)
