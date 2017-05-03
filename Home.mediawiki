@@ -80,6 +80,14 @@ Wie schon bei den Sensoren gibt es wieder verschiedene Arten. Am einfachsten sin
 ** OLEDs sind kleine Displays wie z.B. in Fitness-Trackern die Text oder kleine Grafiken einfarbig darstellen können
 ** [https://arduino.stackexchange.com/questions/4263/need-help-hooking-up-an-oled-display Beispiel 1] bzw. [https://github.com/TheSauceMan/u8glib-particle/tree/master/firmware Beispiel 2] zeigen den Betrieb am Photon
 ** Fuer den Raspberry Pi gibt es auch eine [https://learn.adafruit.com/adafruit-oled-displays-for-raspberry-pi/introduction Anleitung mit Python-Software]
+** Pin Belegung Raspberry:
+*** 6 -> GND
+*** 1 -> VCC
+*** 24 -> CS
+*** 8 -> RES
+*** 10 -> D/C
+*** 23 -> CLK
+*** 19 -> DIN
 
 === Diverses === 
 
