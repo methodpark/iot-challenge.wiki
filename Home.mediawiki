@@ -12,7 +12,7 @@
 ** Adapter Micro USB auf USB - Zum Anschluss von Maus und Tastatur
 ** Micro-USB-Kabel
 ** '''Zugang:''' SSH ist auf allen Pis aktiviert und sollte mittels eines SSH-Clients (unter Windows z.B. mit Putty) unter raspberrypi.local erreichbar. Username: pi Passwort: raspberry
-** **Wifi**: Entweder schliesst ihr den Pi mittels HDMI an einen Bildschirm an, und konfiguriert das WLAN via Tastatur und Maus. Oder ihr nehmt die SD-Karte und editiert die die Datei ''etc/wpa_supplicant/wpa_supplicant.conf'' und fuegt folgendes an das Ende der Datei hinzu:
+** '''Wifi''': Entweder schliesst ihr den Pi mittels HDMI an einen Bildschirm an, und konfiguriert das WLAN via Tastatur und Maus. Oder ihr nehmt die SD-Karte und editiert die die Datei ''etc/wpa_supplicant/wpa_supplicant.conf'' und fuegt folgendes an das Ende der Datei hinzu:
  network={
  	ssid="Name deines WLANs"
  	psk="das passwort"
