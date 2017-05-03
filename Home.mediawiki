@@ -78,6 +78,7 @@ Wie schon bei den Sensoren gibt es wieder verschiedene Arten. Am einfachsten sin
 
 * '''OLED''': http://www.exp-tech.de/0-96-inch-oled-a [http://www.waveshare.com/wiki/0.96inch_OLED_(A) Infos]
 ** OLEDs sind kleine Displays wie z.B. in Fitness-Trackern die Text oder kleine Grafiken einfarbig darstellen können
+** Das Display wird ueber SPI angesprochen
 ** [https://arduino.stackexchange.com/questions/4263/need-help-hooking-up-an-oled-display Beispiel 1] bzw. [https://github.com/TheSauceMan/u8glib-particle/tree/master/firmware Beispiel 2] zeigen den Betrieb am Photon
 ** Fuer den Raspberry Pi gibt es auch eine [https://learn.adafruit.com/adafruit-oled-displays-for-raspberry-pi/introduction Anleitung mit Python-Software]
 ** Pin Belegung Raspberry:
