@@ -98,7 +98,6 @@ Wie schon bei den Sensoren gibt es wieder verschiedene Arten. Am einfachsten sin
 * Widerstaende:
 * 5x 220 Ohm
 * 2x 330 Ohm
-* 2x 3 kOhm
 * 2x 2 kOhm
 * 2x 1 kOhm
 
