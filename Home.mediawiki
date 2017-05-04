@@ -140,15 +140,23 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 * Intel Genuino (1) 
 ** Das Genuino ist ein leistungsfähiger Arduino-Clone auf dem Arduino-Sketches aus dem Internet direkt lauffähig sein sollten
 
-* NORDIC nRF51 Development Kit
+* NORDIC nRF51 Development Kit (1)
 ** Bluetooth LE Board
 ** https://www.nordicsemi.com/eng/Products/nRF51-DK
 
+* LightBlue Bean (1)
+** Kleines Bluetooth LE Entwicklunsboard, Arduino-kompatibel
+**https://store.punchthrough.com/collections/bean-family/products/bean
+
+* LinkIt ONE (1)
+** Wearable Development Board
+** GSM, GPRS, Bluetooth, WiFi, GPS
+** https://www.seeedstudio.com/LinkIt-ONE-p-2017.html
 
 
 === Amazon Echo Dot ===
 
-* Amazon Echo Dot (1)
+* Amazon Echo Dot (2)
 ** Mit dem [https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=202011640 Amazon Echo Dot] kann ein sprachbasiertes User Interface umgesetzt werden
 ** Beispielprojekt mit Echo Dot und Photon auf [https://www.hackster.io/patriot-iot/alexa-controlled-photon-project-without-alexa-coding-f47d84?ref=part&ref_id=19955&offset=1 hackster.io]
 
