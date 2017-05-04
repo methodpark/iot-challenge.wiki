@@ -136,8 +136,15 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 ** Micro-SD Speicherkarte, 16 GB (2)
 
 * Photon (1)
+
 * Intel Genuino (1) 
 ** Das Genuino ist ein leistungsfähiger Arduino-Clone auf dem Arduino-Sketches aus dem Internet direkt lauffähig sein sollten
+
+* NORDIC nRF51 Development Kit
+** Bluetooth LE Board
+** https://www.nordicsemi.com/eng/Products/nRF51-DK
+
+
 
 === Amazon Echo Dot ===
 
