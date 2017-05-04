@@ -126,7 +126,7 @@ Wie schon bei den Sensoren gibt es wieder verschiedene Arten. Am einfachsten sin
 
 == Im Pool ==
 
-Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
+Die Resourcen im Pool stehen den Teams gemeinsam zur Verfügung
 
 === Controller ===
 
