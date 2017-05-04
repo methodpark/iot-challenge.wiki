@@ -153,6 +153,10 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 ** GSM, GPRS, Bluetooth, WiFi, GPS
 ** https://www.seeedstudio.com/LinkIt-ONE-p-2017.html
 
+* CC2541 SensorTag Development Kit (2)
+** http://www.ti.com/tool/cc2541dk-sensor 
+
+* Arduino Nano (3)
 
 === Amazon Echo Dot ===
 
@@ -186,10 +190,24 @@ Die Resourcen im Pool stehen den Teams gemeinsame zur Verfügung
 * Buzzer (2)
 * Rotary Switch (2)
 * OLED (1)
+* diverse zusätzlicheSensoren
 * Breadboard groß (2)
 * Micro-USB-Kabel (1)
 * 8GB SD-Karte (1)
 
+=== Sonstiges ===
+
+* Thingssee One Developer Kit (1)
+** https://www.thingsee.com/
+
+* Grove Starter Kit for Photon (2)
+** https://www.seeedstudio.com/Grove-Starter-Kit-for-Photon-p-2179.html
+
+* tp-link Smart Wi-Fi Plug HS100 (1)
+** WLAN-steuerbare Steckdose
+
+* EDIMAX Smart Plug Switch SP-1101W (2)
+** WLAN-steuerbare Steckdose
 
 == (Sensor-)Daten austauschen ==
 
