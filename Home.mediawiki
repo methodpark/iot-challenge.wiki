@@ -135,8 +135,6 @@ Die Resourcen im Pool stehen den Teams gemeinsam zur Verfügung
 ** HDMI Kabel (2)
 ** Micro-SD Speicherkarte, 16 GB (2)
 
-* Photon (1)
-
 * Intel Genuino (1) 
 ** Das Genuino ist ein leistungsfähiger Arduino-Clone auf dem Arduino-Sketches aus dem Internet direkt lauffähig sein sollten
 
@@ -156,32 +154,32 @@ Die Resourcen im Pool stehen den Teams gemeinsam zur Verfügung
 * CC2541 SensorTag Development Kit (2)
 ** http://www.ti.com/tool/cc2541dk-sensor 
 
-* Arduino Nano (3)
+* Arduino Nano (2)
 
 === Amazon Echo Dot ===
 
-* Amazon Echo Dot (2)
+* Amazon Echo Dot (1)
 ** Mit dem [https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=202011640 Amazon Echo Dot] kann ein sprachbasiertes User Interface umgesetzt werden
 ** Beispielprojekt mit Echo Dot und Photon auf [https://www.hackster.io/patriot-iot/alexa-controlled-photon-project-without-alexa-coding-f47d84?ref=part&ref_id=19955&offset=1 hackster.io]
 
 
 === Pi Kamera ===
 
-* Pi Kamera mit Anschlusskabel (2)
+* Pi Kamera mit Anschlusskabel (0)
 ** Mit der Raspi Kamera können sowohl Bilder als auch Videos aufgezeichnet werden. Ein Einführung in die Programmierung gibt es [https://www.raspberrypi.org/learning/getting-started-with-picamera/ hier]
 
 === NFC Leser ===
-* '''NFC Leser''' (2)
+* '''NFC Leser''' (0)
 ** [https://www.adafruit.com/product/364 PN532]
 ** auch in der Particle library unterstuetzt!
 
 === Schrittmotoren ===
 
-* [http://www.instructables.com/id/Control-DC-and-stepper-motors-with-L298N-Dual-Moto/ L298N Motortreiber] (3)
+* [http://www.instructables.com/id/Control-DC-and-stepper-motors-with-L298N-Dual-Moto/ L298N Motortreiber] (2)
 
 === Sensoren/Aktoren wie in den Teamkits ===
 
-* Bewegungssensor wie im Teamkit (1)
+* Bewegungssensor wie im Teamkit (0)
 * Accelerometer (1)
 * Mikrofon (1)
 * Lichtsensor  (1)
@@ -193,7 +191,6 @@ Die Resourcen im Pool stehen den Teams gemeinsam zur Verfügung
 * diverse zusätzlicheSensoren
 * Breadboard groß (2)
 * Micro-USB-Kabel (1)
-* 8GB SD-Karte (1)
 
 === Sonstiges ===
 
@@ -206,7 +203,7 @@ Die Resourcen im Pool stehen den Teams gemeinsam zur Verfügung
 * tp-link Smart Wi-Fi Plug HS100 (1)
 ** WLAN-steuerbare Steckdose
 
-* EDIMAX Smart Plug Switch SP-1101W (2)
+* EDIMAX Smart Plug Switch SP-1101W (0)
 ** WLAN-steuerbare Steckdose
 
 == (Sensor-)Daten austauschen ==
